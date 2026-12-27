@@ -128,6 +128,17 @@ Fusing layers reduced GPU compute time by 13.7% at batch size 128 with the data 
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:22D3EE,50:6366F1,100:A78BFA&animation=twinkling"/>
 
+## 📊 GitHub Activity
+
+<p align="center">
+  <img width="49%" src="./assets/stats.svg" alt="GitHub stats including contributions over the last 365 days"/>
+  <img width="49%" src="./assets/streak.svg" alt="Current and longest contribution streaks in days"/>
+  <br/>
+  <img width="62%" src="./assets/languages.svg" alt="Most used programming languages by code size"/>
+</p>
+
+<p align="center"><sub>Language percentages reflect code bytes in my public, non-fork repositories. Cards refresh daily.</sub></p>
+
 ## 🧩 Technical Skills
 
 <div align="center">
