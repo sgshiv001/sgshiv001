@@ -10,27 +10,27 @@
 <rect x="26" y="59" width="448" height="2" fill="url(#accent)"/>
 <g font-family="Arial, Helvetica, sans-serif">
 <text x="26" y="40" fill="#f8faff" font-size="26" font-weight="700" text-anchor="start">Most Used Languages</text>
-<rect x="26.000" y="85" width="85.169" height="16" fill="#67e8f9"/>
+<rect x="26.000" y="85" width="85.942" height="16" fill="#67e8f9"/>
 <circle cx="32" cy="140" r="6" fill="#67e8f9"/>
 <text x="48" y="147" fill="#eaf2ff" font-size="18" font-weight="500" text-anchor="start">Python</text>
-<text x="231" y="147" fill="#67e8f9" font-size="18" font-weight="700" text-anchor="end">19.0%</text>
-<rect x="111.169" y="85" width="74.768" height="16" fill="#818cf8"/>
+<text x="231" y="147" fill="#67e8f9" font-size="18" font-weight="700" text-anchor="end">19.2%</text>
+<rect x="111.942" y="85" width="74.608" height="16" fill="#818cf8"/>
 <circle cx="265" cy="140" r="6" fill="#818cf8"/>
 <text x="281" y="147" fill="#eaf2ff" font-size="18" font-weight="500" text-anchor="start">HTML</text>
 <text x="464" y="147" fill="#818cf8" font-size="18" font-weight="700" text-anchor="end">16.7%</text>
-<rect x="185.936" y="85" width="70.586" height="16" fill="#c4a1ff"/>
+<rect x="186.550" y="85" width="70.436" height="16" fill="#c4a1ff"/>
 <circle cx="32" cy="187" r="6" fill="#c4a1ff"/>
 <text x="48" y="194" fill="#eaf2ff" font-size="18" font-weight="500" text-anchor="start">JavaScript</text>
-<text x="231" y="194" fill="#c4a1ff" font-size="18" font-weight="700" text-anchor="end">15.8%</text>
-<rect x="256.522" y="85" width="63.830" height="16" fill="#5eead4"/>
+<text x="231" y="194" fill="#c4a1ff" font-size="18" font-weight="700" text-anchor="end">15.7%</text>
+<rect x="256.986" y="85" width="63.694" height="16" fill="#5eead4"/>
 <circle cx="265" cy="187" r="6" fill="#5eead4"/>
 <text x="281" y="194" fill="#eaf2ff" font-size="18" font-weight="500" text-anchor="start">TypeScript</text>
 <text x="464" y="194" fill="#5eead4" font-size="18" font-weight="700" text-anchor="end">14.2%</text>
-<rect x="320.352" y="85" width="45.080" height="16" fill="#ffbd89"/>
+<rect x="320.680" y="85" width="44.984" height="16" fill="#ffbd89"/>
 <circle cx="32" cy="234" r="6" fill="#ffbd89"/>
 <text x="48" y="241" fill="#eaf2ff" font-size="18" font-weight="500" text-anchor="start">CSS</text>
-<text x="231" y="241" fill="#ffbd89" font-size="18" font-weight="700" text-anchor="end">10.1%</text>
-<rect x="365.433" y="85" width="108.567" height="16" fill="#8398b8"/>
+<text x="231" y="241" fill="#ffbd89" font-size="18" font-weight="700" text-anchor="end">10.0%</text>
+<rect x="365.664" y="85" width="108.336" height="16" fill="#8398b8"/>
 <circle cx="265" cy="234" r="6" fill="#8398b8"/>
 <text x="281" y="241" fill="#eaf2ff" font-size="18" font-weight="500" text-anchor="start">Other</text>
 <text x="464" y="241" fill="#8398b8" font-size="18" font-weight="700" text-anchor="end">24.2%</text>
