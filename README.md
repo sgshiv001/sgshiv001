@@ -135,9 +135,11 @@ Fusing layers reduced GPU compute time by 13.7% at batch size 128 with the data 
   <img width="49%" src="./assets/streak.svg" alt="Current and longest contribution streaks in days"/>
   <br/>
   <img width="62%" src="./assets/languages.svg" alt="Most used programming languages by code size"/>
+  <br/>
+  <img width="100%" src="./assets/snake.svg" alt="A cyan snake traces my GitHub contributions across the past year. Brighter violet squares represent busier days."/>
 </p>
 
-<p align="center"><sub>Language percentages reflect code bytes in my public, non-fork repositories. Cards refresh daily.</sub></p>
+<p align="center"><sub>Language percentages reflect code bytes in my public, non-fork repositories. Stats and the contribution snake refresh daily.</sub></p>
 
 ## 🧩 Technical Skills
 
