@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="136" viewBox="0 0 500 136" role="img" aria-labelledby="title">
+  <title id="title">Verdyn — CAMPUS ANALYTICS</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2=".3">
+      <stop stop-color="#0a1327"/><stop offset="1" stop-color="#17493c"/>
+    </linearGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="1" fill="#b2f18d"/>
+    </pattern>
+  </defs>
+  <rect width="500" height="136" rx="10" fill="url(#background)"/>
+  <rect x="305" width="195" height="136" fill="url(#dots)" opacity=".25"/>
+  <text x="25" y="48" font-family="Consolas, monospace" font-size="15" letter-spacing="1.5" fill="#b2f18d">CAMPUS ANALYTICS</text>
+  <text x="23" y="94" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="bold" letter-spacing="-1.5" fill="#f6f9ff">Verdyn</text>
+  <g fill="none" stroke="#b2f18d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M377 93V62h18v31m0 0V44h23v49m0-24h18v24M365 94h89"/>
+    <path d="M405 55h2m-2 12h2m-2 12h2m-21-5h1m41 5h1" stroke-width="4"/>
+    <path d="M434 57q-8-23 27-29-1 33-27 29l16-17" fill="#1d5445"/>
+  </g>
+</svg>

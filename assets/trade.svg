@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="136" viewBox="0 0 500 136" role="img" aria-labelledby="title">
+  <title id="title">TradeVelocity — PAPER TRADING</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2=".3">
+      <stop stop-color="#0a1327"/><stop offset="1" stop-color="#104650"/>
+    </linearGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="1" fill="#5fefd2"/>
+    </pattern>
+  </defs>
+  <rect width="500" height="136" rx="10" fill="url(#background)"/>
+  <rect x="305" width="195" height="136" fill="url(#dots)" opacity=".25"/>
+  <text x="25" y="48" font-family="Consolas, monospace" font-size="15" letter-spacing="1.5" fill="#5fefd2">PAPER TRADING</text>
+  <text x="23" y="94" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="bold" letter-spacing="-1.5" fill="#f6f9ff">TradeVelocity</text>
+  <g fill="none" stroke="#5fefd2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M355 100l26-26 18 9 35-35 12 6 23-26" stroke-width="2" opacity=".45"/>
+    <path d="M367 69v31m20-50v34m20-19v33m20-59v36m20-51v33"/>
+    <path d="M367 78v10m20-28v14m40-24v16m20-32v13" stroke-width="10" stroke-linecap="butt"/>
+    <path d="M407 73v16" stroke="#fca5b5" stroke-width="10" stroke-linecap="butt"/>
+  </g>
+</svg>

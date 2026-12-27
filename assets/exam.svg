@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="136" viewBox="0 0 500 136" role="img" aria-labelledby="title">
+  <title id="title">Exam Fortress — ONLINE ASSESSMENTS</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2=".3">
+      <stop stop-color="#0a1327"/><stop offset="1" stop-color="#432961"/>
+    </linearGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="1" fill="#d5acff"/>
+    </pattern>
+  </defs>
+  <rect width="500" height="136" rx="10" fill="url(#background)"/>
+  <rect x="305" width="195" height="136" fill="url(#dots)" opacity=".25"/>
+  <text x="25" y="48" font-family="Consolas, monospace" font-size="15" letter-spacing="1.5" fill="#d5acff">ONLINE ASSESSMENTS</text>
+  <text x="23" y="94" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="bold" letter-spacing="-1.5" fill="#f6f9ff">Exam Fortress</text>
+  <g fill="none" stroke="#d5acff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="375" y="30" width="60" height="77" rx="6"/>
+    <rect x="392" y="25" width="26" height="11" rx="4" fill="#32254a"/>
+    <path d="M386 52l4 4 7-9m6 6h21m-38 15 4 4 7-9m6 6h11m-28 16h16"/>
+    <circle cx="437" cy="86" r="21" fill="#30224b"/>
+    <path d="M437 73v13l8 4"/>
+  </g>
+</svg>

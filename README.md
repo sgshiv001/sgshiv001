@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Shivanshu Gupta — Applied AI, Computer Vision and Software Engineering" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1020,50:172554,100:312E81&text=Shivanshu%20Gupta&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Applied%20AI%20%20%7C%20%20Computer%20Vision%20%20%7C%20%20Software%20Engineering&descSize=17&descAlignY=58&animation=fadeIn"/>
+<img width="100%" alt="Shivanshu Gupta — Applied AI, Computer Vision and GPU Computing" src="./assets/header.svg"/>
 
 <img alt="Building vision models and benchmarking CUDA inference" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1100&color=22D3EE&center=true&vCenter=true&width=760&lines=Teaching+a+CNN+to+read+handwritten+digits;Benchmarking+inference+on+an+RTX+5060;Forecasting+campus+energy+demand+with+Python;Building+APIs+with+FastAPI"/>
 
@@ -15,13 +15,116 @@
 
 ## 👋 About Me
 
-I'm **Shivanshu Gupta**, an **MCA student specializing in Artificial Intelligence** at **Bennett University, Greater Noida**.
+I'm **Shivanshu Gupta**, an MCA student specializing in **Artificial Intelligence at Bennett University** in Greater Noida. I build computer vision models and software for the web, Windows and Android.
 
-I build computer vision models and test how they perform on real hardware. For my thesis, I wanted to know how many images a GPU needs to process at once to beat a CPU when you count data transfer time.
+My thesis started with a question. **When does a GPU beat a CPU at reading handwritten digits?** On my laptop, the CPU won for a single image. At 128 images, the GPU finished in **0.141 ms** including data transfers, compared with **3.270 ms** for the CPU.
 
-- 🤖 **Interests** · Computer vision, applied machine learning and GPU computing
-- 🎓 **Research** · Handwritten digit recognition with PyTorch and CUDA C++
-- 🛠️ **Software projects** · Campus resource forecasting and a shared order book for paper trading
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:22D3EE,50:6366F1,100:A78BFA&animation=twinkling"/>
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/sgshiv001/GPU-Accelerated-Visual-Pattern-Matching./"><img width="100%" src="./assets/vision.svg" alt="GPU-Accelerated Visual Pattern Matching"/></a>
+
+For my **GPU-Accelerated Visual Pattern Matching** thesis, I built a CUDA digit classifier. It matched PyTorch on all 360 test images.
+
+`CUDA C++` `PyTorch` `Python`
+
+[View repository ↗](https://github.com/sgshiv001/GPU-Accelerated-Visual-Pattern-Matching./) · [Try the demo ↗](https://sgshiv001.github.io/GPU-Accelerated-Visual-Pattern-Matching./)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/sgshiv001/TRADE-VELOCITY"><img width="100%" src="./assets/trade.svg" alt="TradeVelocity"/></a>
+
+I built **TradeVelocity’s** order-matching engine for a team project at Bennett. It handles partial fills and matches orders by price, then arrival time.
+
+`Python` `React` `PostgreSQL`
+
+[View repository ↗](https://github.com/sgshiv001/TRADE-VELOCITY)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/sgshiv001/Verdyn-AI-Campus-Digital-Twin"><img width="100%" src="./assets/verdyn.svg" alt="Verdyn"/></a>
+
+**Verdyn** helps facilities teams forecast electricity and water demand. Upload a CSV or explore two years of simulated readings from 10 buildings.
+
+`Python` `FastAPI` `Uvicorn`
+
+[View repository ↗](https://github.com/sgshiv001/Verdyn-AI-Campus-Digital-Twin)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/sgshiv001/inventrack-inventory-management"><img width="100%" src="./assets/inventory.svg" alt="InvenTrack"/></a>
+
+Retailers use **InvenTrack** to plan reorders and record deliveries on Windows and the web. Each receipt updates stock and the ledger in one transaction.
+
+`Node.js` `SQLite` `Electron`
+
+[View repository ↗](https://github.com/sgshiv001/inventrack-inventory-management)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/sgshiv001/LAPCONT"><img width="100%" src="./assets/lapcont.svg" alt="LapCont"/></a>
+
+**LapCont** is an Android companion prototype for Windows. Pair by QR code, choose which controls the phone can use and lock the PC remotely.
+
+`Kotlin` `C# / .NET` `Go`
+
+[View repository ↗](https://github.com/sgshiv001/LAPCONT)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/sgshiv001/NEET-Fortress"><img width="100%" src="./assets/exam.svg" alt="Exam Fortress"/></a>
+
+**Exam Fortress** is an assessment prototype. Teachers build question banks and generate randomized papers. Students can resume timed tests and review answers.
+
+`React` `Vinext` `Cloudflare`
+
+[View repository ↗](https://github.com/sgshiv001/NEET-Fortress)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><strong>🔍 Engineering details and benchmark results</strong></summary>
+
+**CUDA Vision** · My CNN recognized 347 of 360 handwritten digits (96.39%). The HOG–PCA–SVM baseline recognized 336 (93.33%). I timed the fused CUDA implementation on an RTX 5060 Laptop GPU against single-threaded PyTorch on an Intel Core i7-14650HX.
+
+| Images per batch | CPU | GPU including transfers |
+| ---: | ---: | ---: |
+| 1 | 0.057 ms | 0.065 ms |
+| 8 | 0.315 ms | 0.069 ms |
+| 128 | 3.270 ms | 0.141 ms |
+| 512 | 12.738 ms | 0.453 ms |
+
+Fusing layers reduced GPU compute time by 13.7% at batch size 128 with the data already on the device. [Reproduce the benchmark](https://github.com/sgshiv001/GPU-Accelerated-Visual-Pattern-Matching./blob/HEAD/vision/BENCHMARK.md)
+
+[![Windows dashboard showing digit recognition and GPU timings](https://raw.githubusercontent.com/sgshiv001/GPU-Accelerated-Visual-Pattern-Matching./HEAD/docs/screenshots/windows-live-cuda.jpg)](https://sgshiv001.github.io/GPU-Accelerated-Visual-Pattern-Matching./)
+
+**TradeVelocity** · A heap finds the best available price. At each price, a FIFO queue gives earlier orders priority. [Read the architecture notes](https://github.com/sgshiv001/TRADE-VELOCITY/blob/HEAD/docs/architecture.md)
+
+**Verdyn** · The importer checks each CSV independently and keeps valid datasets available after a restart.
+
+**InvenTrack** · The Node.js API checks the user's role before each inventory change. A SQLite transaction keeps stock counts and ledger entries in sync.
+
+**LapCont** · The Windows companion lets the PC owner grant access separately for the camera and microphone and stop both together.
+
+**Exam Fortress** · Coordinators set the question count, time limit and scoring rules. The timed runner draws questions from the selected bank and saves progress in the browser.
+
+</details>
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:22D3EE,50:6366F1,100:A78BFA&animation=twinkling"/>
 
@@ -90,102 +193,6 @@ I build computer vision models and test how they perform on real hardware. For m
 <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-CB5311?style=for-the-badge&logo=cloudflare&logoColor=white"/>
 
 </div>
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:22D3EE,50:6366F1,100:A78BFA&animation=twinkling"/>
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🌱 Verdyn
-
-A dashboard that helps campus facilities teams spot unusual electricity and water use.
-
-- Compare hourly readings across buildings.
-- Forecast demand and investigate spikes.
-- Validate CSV uploads or explore two years of simulated data from 10 buildings.
-
-**Core stack**
-
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img alt="Uvicorn" src="https://img.shields.io/badge/Uvicorn-4051B5?style=flat-square"/>
-
-<br/><br/>
-
-<a href="https://github.com/sgshiv001/Verdyn-AI-Campus-Digital-Twin"><img alt="Explore Repository" src="https://img.shields.io/badge/Explore%20Repository-172554?style=for-the-badge&logo=github&logoColor=white"/></a>
-
-</td>
-<td width="50%" valign="top">
-
-### 📈 TradeVelocity
-
-A paper trading simulator my team built at Bennett University. I developed the core order-matching engine.
-
-- Trade with ₹10 lakh in virtual funds.
-- Watch limit orders fill in a shared order book.
-- Track a portfolio across web, Windows and Android.
-
-**Core stack**
-
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169A1?style=flat-square&logo=postgresql&logoColor=white"/>
-
-<br/><br/>
-
-<a href="https://github.com/sgshiv001/TRADE-VELOCITY"><img alt="Explore Repository" src="https://img.shields.io/badge/Explore%20Repository-172554?style=for-the-badge&logo=github&logoColor=white"/></a>
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 🧠 GPU-Accelerated Visual Pattern Matching
-
-I trained a digit classifier, implemented its inference in CUDA C++ and benchmarked it on an RTX 5060 Laptop GPU.
-
-- **Accuracy** · My CNN recognized 347 of 360 test digits (96.39%). A support vector machine recognized 336 (93.33%).
-- **Correctness** · My CUDA implementation matched PyTorch’s predictions on all 360 images.
-- **Speed** · The CPU won on a single image. At 128 images per batch, CUDA took **0.141 ms** including transfers, compared with **3.270 ms** for single-threaded PyTorch on the CPU.
-
-**Core stack**
-
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-DA452B?style=flat-square&logo=pytorch&logoColor=white"/>
-<img alt="CUDA C++" src="https://img.shields.io/badge/CUDA%20C%2B%2B-518107?style=flat-square&logo=nvidia&logoColor=white"/>
-<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-ED8300?style=flat-square&logo=scikitlearn&logoColor=white"/>
-
-<br/><br/>
-
-<a href="https://github.com/sgshiv001/GPU-Accelerated-Visual-Pattern-Matching./"><img alt="Explore Repository" src="https://img.shields.io/badge/Explore%20Repository-172554?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://sgshiv001.github.io/GPU-Accelerated-Visual-Pattern-Matching./"><img alt="Try the Demo" src="https://img.shields.io/badge/Try%20the%20Demo-0E7490?style=for-the-badge"/></a>
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><strong>🔍 Engineering details and benchmark results</strong></summary>
-
-**Verdyn** checks incoming CSV files individually and saves each valid dataset so teams can switch between uploads.
-
-**TradeVelocity** uses heaps to find the best price and FIFO queues to match orders in arrival order at each price. [Read the architecture notes](https://github.com/sgshiv001/TRADE-VELOCITY/blob/HEAD/docs/architecture.md)
-
-**CUDA** benchmarks separate GPU computation from data transfers. Combining layers into fewer kernels reduced median GPU time by 13.7% at batch size 128 with data already on the device. [Reproduce the benchmark](https://github.com/sgshiv001/GPU-Accelerated-Visual-Pattern-Matching./blob/HEAD/vision/BENCHMARK.md)
-
-[![Windows dashboard showing digit recognition and GPU timings](https://raw.githubusercontent.com/sgshiv001/GPU-Accelerated-Visual-Pattern-Matching./HEAD/docs/screenshots/windows-live-cuda.jpg)](https://sgshiv001.github.io/GPU-Accelerated-Visual-Pattern-Matching./)
-
-</details>
-
-<details>
-<summary><strong>More projects</strong></summary>
-
-- [InvenTrack](https://github.com/sgshiv001/inventrack-inventory-management) helps retailers track purchases, stock movements and shipments across Windows and the web.
-- [LAPCONT](https://github.com/sgshiv001/LAPCONT) pairs an Android phone with a Windows PC for remote controls and proximity detection.
-
-</details>
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:22D3EE,50:6366F1,100:A78BFA&animation=twinkling"/>
 

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="136" viewBox="0 0 500 136" role="img" aria-labelledby="title">
+  <title id="title">CUDA Vision — DIGIT RECOGNITION</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2=".3">
+      <stop stop-color="#0a1327"/><stop offset="1" stop-color="#123e66"/>
+    </linearGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="1" fill="#65e3ff"/>
+    </pattern>
+  </defs>
+  <rect width="500" height="136" rx="10" fill="url(#background)"/>
+  <rect x="305" width="195" height="136" fill="url(#dots)" opacity=".25"/>
+  <text x="25" y="48" font-family="Consolas, monospace" font-size="15" letter-spacing="1.5" fill="#65e3ff">DIGIT RECOGNITION</text>
+  <text x="23" y="94" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="bold" letter-spacing="-1.5" fill="#f6f9ff">CUDA Vision</text>
+  <g fill="none" stroke="#65e3ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="1.4" opacity=".55">
+      <path d="M382 35h-12v12m0 45v12h12m62 0h12V92m0-45V35h-12"/>
+      <path stroke-dasharray="1 6" d="M380 43h68M380 96h68"/>
+    </g>
+    <path d="M435 48h-33l-7 22q11-6 23-4c19 4 9 29-9 27q-11 0-16-6" stroke-width="7" stroke-linejoin="bevel"/>
+    <path d="M362 72h101" stroke-width="1.8" stroke="#ffffff"/>
+  </g>
+</svg>
