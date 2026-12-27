@@ -17,9 +17,15 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TZ: Asia/Kolkata
         run: python3 scripts/profile_cards.py
+      - name: Animate the public contribution calendar
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake.svg?color_snake=#67e8f9&color_dots=#162746,#344583,#6366f1,#8975fa,#c4a1ff
       - name: Publish changed cards
         run: |
-          git add assets/stats.svg assets/streak.svg assets/languages.svg
+          git add assets/stats.svg assets/streak.svg assets/languages.svg assets/snake.svg
           if git diff --cached --quiet; then
             exit 0
           fi
