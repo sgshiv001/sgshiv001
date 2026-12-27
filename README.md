@@ -32,9 +32,16 @@ I build computer vision models and test how they perform on real hardware. For m
 **Programming Languages**
 
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img alt="C" src="https://img.shields.io/badge/C-425B91?style=for-the-badge&logo=c&logoColor=white"/>
 <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
 <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-AE7200?style=for-the-badge&logo=javascript&logoColor=white"/>
 <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+
+**Computer Science Fundamentals**
+
+<img alt="Data Structures" src="https://img.shields.io/badge/Data%20Structures-1D4ED8?style=for-the-badge"/>
+<img alt="Algorithms" src="https://img.shields.io/badge/Algorithms-6D28D9?style=for-the-badge"/>
+<img alt="Object-Oriented Programming" src="https://img.shields.io/badge/Object--Oriented%20Programming-0E7490?style=for-the-badge"/>
 
 **Machine Learning & Computer Vision**
 
@@ -42,6 +49,8 @@ I build computer vision models and test how they perform on real hardware. For m
 <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-ED8300?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
 <img alt="CNNs" src="https://img.shields.io/badge/CNNs-6D5AE6?style=for-the-badge"/>
 <img alt="SVM" src="https://img.shields.io/badge/SVM-0E7490?style=for-the-badge"/>
+<img alt="HOG" src="https://img.shields.io/badge/HOG-0369A1?style=for-the-badge"/>
+<img alt="PCA" src="https://img.shields.io/badge/PCA-4338CA?style=for-the-badge"/>
 <img alt="Feature Extraction" src="https://img.shields.io/badge/Feature%20Extraction-4F46E5?style=for-the-badge"/>
 <img alt="Model Evaluation" src="https://img.shields.io/badge/Model%20Evaluation-2563EB?style=for-the-badge"/>
 
@@ -51,8 +60,19 @@ I build computer vision models and test how they perform on real hardware. For m
 <img alt="Kernel Fusion" src="https://img.shields.io/badge/Kernel%20Fusion-4F46E5?style=for-the-badge"/>
 <img alt="Nsight Systems" src="https://img.shields.io/badge/Nsight%20Systems-34567A?style=for-the-badge"/>
 <img alt="Inference Benchmarking" src="https://img.shields.io/badge/Inference%20Benchmarking-0F766E?style=for-the-badge"/>
+<img alt="cuBLAS" src="https://img.shields.io/badge/cuBLAS-487109?style=for-the-badge&logo=nvidia&logoColor=white"/>
+<img alt="CUDA Events" src="https://img.shields.io/badge/CUDA%20Events-155E75?style=for-the-badge"/>
+<img alt="Compute Sanitizer" src="https://img.shields.io/badge/Compute%20Sanitizer-334155?style=for-the-badge"/>
+<img alt="Matrix Tiling" src="https://img.shields.io/badge/Matrix%20Tiling-5947B3?style=for-the-badge"/>
 
-**Frameworks & Backend**
+**Frontend & Desktop**
+
+<img alt="React" src="https://img.shields.io/badge/React-087693?style=for-the-badge&logo=react&logoColor=white"/>
+<img alt="HTML5" src="https://img.shields.io/badge/HTML5-C84B28?style=for-the-badge&logo=html5&logoColor=white"/>
+<img alt="CSS" src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white"/>
+<img alt="Electron" src="https://img.shields.io/badge/Electron-255266?style=for-the-badge&logo=electron&logoColor=white"/>
+
+**Backend & APIs**
 
 <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
 <img alt="Uvicorn" src="https://img.shields.io/badge/Uvicorn-4051B5?style=for-the-badge"/>
@@ -62,9 +82,12 @@ I build computer vision models and test how they perform on real hardware. For m
 **Databases & Developer Tools**
 
 <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-00618A?style=for-the-badge&logo=mysql&logoColor=white"/>
 <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
 <img alt="Git" src="https://img.shields.io/badge/Git-E4492C?style=for-the-badge&logo=git&logoColor=white"/>
 <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge"/>
+<img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-CB5311?style=for-the-badge&logo=cloudflare&logoColor=white"/>
 
 </div>
 
