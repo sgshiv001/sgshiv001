@@ -11,7 +11,7 @@
 <g font-family="Arial, Helvetica, sans-serif">
 <text x="26" y="40" fill="#f8faff" font-size="26" font-weight="700" text-anchor="start">Contribution Streak · Days</text>
 <circle cx="123" cy="166" r="81" fill="#0c1930" stroke="url(#accent)" stroke-width="5"/>
-<text x="123" y="168" fill="#78edff" font-size="53" font-weight="700" text-anchor="middle">1</text>
+<text x="123" y="168" fill="#78edff" font-size="53" font-weight="700" text-anchor="middle">0</text>
 <text x="123" y="197" fill="#c3d5f6" font-size="17" font-weight="500" text-anchor="middle">Current streak</text>
 <text x="250" y="120" fill="#bcaaff" font-size="35" font-weight="700" text-anchor="start">7</text>
 <text x="250" y="146" fill="#eaf2ff" font-size="19" font-weight="500" text-anchor="start">Longest streak</text>
